@@ -33,7 +33,7 @@ pub use pause::{
     evaluate_app_rule_mute, evaluate_pause_states, query_battery_saver_active,
     query_on_battery_power, sample_live_pause_signals,
 };
-pub use tray::{SystemTrayIcon, TrayCommand};
+pub use tray::{SystemTrayIcon, TrayCommand, TrayLabels};
 pub use window::{EmbeddedWindowInspection, Synthetic24h2Host, WallpaperWindow};
 
 /// Hints Windows to trim unused load-time heap pages from this process's working set
